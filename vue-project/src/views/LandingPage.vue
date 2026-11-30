@@ -18,7 +18,7 @@
 
     <!-- HERO -->
     <header class="hero">
-      <div class="bg"><img :src="img('photo-1719179542047-a4d84fd35c1f', 1600)" alt="" /></div>
+      <div class="bg"><img :src="img('photo-1636814435314-9e9e7ea9c078', 1600)" alt="African couple holding hands walking by the water at golden hour" /></div>
       <div class="scrim"></div><div class="scrim2"></div>
       <div class="hero-content">
         <div class="wrap">
@@ -43,7 +43,7 @@
           <p>We built Kondani for how Malawians actually meet — coffee in City Centre, a hike up Mulanje, Afrobeats on a Friday night. Not to keep you scrolling, but to get you onto a real date.</p>
           <p>Every profile is verified with a live selfie, so the person you meet is the person you matched with. No catfish, no bots — just real people, near you.</p>
         </div>
-        <div class="photo"><img :src="img('photo-1633653330687-9955a3796b8c', 900)" alt="" /></div>
+        <div class="photo"><img :src="img('26775328', 900)" alt="African couple sitting together in a lush green garden" /></div>
       </div>
     </section>
 
@@ -52,9 +52,9 @@
       <div class="wrap">
         <div class="head"><h2>From hello to a real date</h2><p>Set up in under two minutes, then meet someone this week.</p></div>
         <div class="how-grid">
-          <div class="how-card"><div class="step-img"><img :src="img('photo-1633653331665-6397dceec7ae', 700)" /><div class="iscr"></div><div class="n">1</div></div><h3>Create your profile</h3><p>Sign up with your phone, add real photos and what you love. Quick and painless.</p></div>
-          <div class="how-card"><div class="step-img"><img :src="img('photo-1633653332950-1557cf45c1fa', 700)" /><div class="iscr"></div><div class="n">2</div></div><h3>Get your gold badge</h3><p>One live selfie verifies you're real. Verified members get 4× more matches.</p></div>
-          <div class="how-card"><div class="step-img"><img :src="img('photo-1633653330768-3e869a81eff8', 700)" /><div class="iscr"></div><div class="n">3</div></div><h3>Match &amp; meet</h3><p>Swipe, post a plan, or get daily picks — then chat, call, and meet for real.</p></div>
+          <div class="how-card"><div class="step-img"><img :src="img('photo-1655683576616-c40706fa79f2', 700)" alt="Smiling African couple embracing outdoors" /><div class="iscr"></div><div class="n">1</div></div><h3>Create your profile</h3><p>Sign up with your phone, add real photos and what you love. Quick and painless.</p></div>
+          <div class="how-card"><div class="step-img"><img :src="img('8386308', 700)" alt="Joyful Black couple laughing together" /><div class="iscr"></div><div class="n">2</div></div><h3>Get your gold badge</h3><p>One live selfie verifies you're real. Verified members get 4× more matches.</p></div>
+          <div class="how-card"><div class="step-img"><img :src="img('photo-1739289671650-622eaee2d480', 700)" alt="Smiling African couple together" /><div class="iscr"></div><div class="n">3</div></div><h3>Match &amp; meet</h3><p>Swipe, post a plan, or get daily picks — then chat, call, and meet for real.</p></div>
         </div>
       </div>
     </section>
@@ -65,20 +65,20 @@
         <div class="head"><div class="k center">Kondani stories</div><h2>Real matches, real meetups</h2></div>
 
         <div class="story">
-          <div class="ph"><img :src="img('photo-1633653331665-6397dceec7ae', 1000)" /></div>
+          <div class="ph"><img :src="img('photo-1739289671650-622eaee2d480', 1000)" alt="Daniel and Grace" /></div>
           <div>
             <div class="stars">★★★★★</div>
             <blockquote>“I posted a coffee plan at Mamma Mia and Grace joined. Six months later, we still meet for coffee every weekend.”</blockquote>
-            <div class="by"><img :src="img('photo-1633653330687-9955a3796b8c', 120)" /><div><div class="nm">Daniel &amp; Grace</div><div class="ct">Lilongwe</div></div></div>
+            <div class="by"><img :src="img('photo-1739289671650-622eaee2d480', 120)" alt="Daniel and Grace" /><div><div class="nm">Daniel &amp; Grace</div><div class="ct">Lilongwe</div></div></div>
           </div>
         </div>
 
         <div class="story rev">
-          <div class="ph"><img :src="img('photo-1719179542047-a4d84fd35c1f', 1000)" /></div>
+          <div class="ph"><img :src="img('photo-1655683576616-c40706fa79f2', 1000)" alt="Thoko and Kondwani" /></div>
           <div>
             <div class="stars">★★★★★</div>
             <blockquote>“Everyone's verified, so it actually felt safe. We matched, video-called that night, and hiked Mulanje that weekend.”</blockquote>
-            <div class="by"><img :src="img('photo-1633653332950-1557cf45c1fa', 120)" /><div><div class="nm">Thoko &amp; Kondwani</div><div class="ct">Blantyre</div></div></div>
+            <div class="by"><img :src="img('photo-1655683576616-c40706fa79f2', 120)" alt="Thoko and Kondwani" /><div><div class="nm">Thoko &amp; Kondwani</div><div class="ct">Blantyre</div></div></div>
           </div>
         </div>
       </div>
@@ -95,7 +95,7 @@
 
     <!-- CLOSING -->
     <section class="closing">
-      <div class="bg"><img :src="img('photo-1633653330768-3e869a81eff8', 1600)" /></div>
+      <div class="bg"><img :src="img('photo-1636814435314-9e9e7ea9c078', 1600)" alt="Couple holding hands at golden hour" /></div>
       <div class="scrim"></div>
       <div class="inner wrap">
         <h2>Your person is out there.</h2>
@@ -128,7 +128,10 @@ import KondaniMark from '@/components/ui/KondaniMark.vue'
 const handleLogoClick = () => {
   window.scrollTo({ top: 0, behavior: 'smooth' })
 }
-const img = (id, w) => `https://images.unsplash.com/${id}?w=${w}&q=80&fit=crop`
+const img = (id, w) =>
+  String(id).startsWith('photo-')
+    ? `https://images.unsplash.com/${id}?w=${w}&q=80&fit=crop`
+    : `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`
 const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 </script>
 
@@ -171,7 +174,7 @@ const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior:
 .mission h2 em,.closing h2 em{font-style:italic;color:#ffd98a;}
 .mission p{color:rgba(241,248,246,.6);font-size:17px;line-height:1.75;margin-bottom:16px;}
 .mission .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 50px 90px -30px rgba(0,0,0,.85);border:1px solid rgba(255,255,255,.09);}
-.mission .photo img{width:100%;height:100%;object-fit:cover;}
+.mission .photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;}
 
 .how{padding:100px 0;background:#0a1820;}
 .how .head{text-align:center;max-width:620px;margin:0 auto 58px;}
@@ -179,7 +182,7 @@ const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior:
 .how .head p{color:rgba(241,248,246,.6);font-size:16px;}
 .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
 .how-card .step-img{border-radius:22px;overflow:hidden;aspect-ratio:5/4;margin-bottom:20px;position:relative;border:1px solid rgba(255,255,255,.09);}
-.how-card .step-img img{width:100%;height:100%;object-fit:cover;}
+.how-card .step-img img{width:100%;height:100%;object-fit:cover;object-position:center 20%;}
 .how-card .step-img .iscr{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(5,13,18,.5));}
 .how-card .step-img .n{position:absolute;top:14px;left:14px;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,#ffd98a,#f4b740);color:#1a1205;font-family:'Outfit',sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center;}
 .how-card h3{font-family:'Outfit',sans-serif;font-weight:700;font-size:21px;margin-bottom:8px;}
@@ -192,11 +195,11 @@ const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior:
 .story:last-child{margin-bottom:0;}
 .story.rev .ph{order:2;}
 .story .ph{border-radius:26px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -30px rgba(0,0,0,.85);border:1px solid rgba(255,255,255,.09);}
-.story .ph img{width:100%;height:100%;object-fit:cover;}
+.story .ph img{width:100%;height:100%;object-fit:cover;object-position:center 20%;}
 .story .stars{color:#f4b740;letter-spacing:4px;margin-bottom:18px;font-size:16px;}
 .story blockquote{font-family:'Fraunces',serif;font-weight:500;font-size:28px;line-height:1.38;color:#fff;margin-bottom:22px;}
 .story .by{display:flex;align-items:center;gap:12px;}
-.story .by img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #f4b740;}
+.story .by img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 20%;border:2px solid #f4b740;}
 .story .by .nm{font-weight:700;font-size:15px;}
 .story .by .ct{color:rgba(241,248,246,.4);font-size:13px;}
 
