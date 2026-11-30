@@ -116,11 +116,7 @@ const route = useRoute()
 const authStore = useAuthStore()
 
 const isSignup = computed(() => route.query.signup === '1')
-const heroImg = computed(() =>
-  isSignup.value
-    ? 'https://images.pexels.com/photos/8386308/pexels-photo-8386308.jpeg?auto=compress&cs=tinysrgb&w=1100'
-    : 'https://images.pexels.com/photos/26775328/pexels-photo-26775328.jpeg?auto=compress&cs=tinysrgb&w=1100'
-)
+const heroImg = 'https://images.unsplash.com/photo-1739289671650-622eaee2d480?w=1100&q=80&fit=crop'
 
 const isVerifying = ref(false)
 const localError = ref('')
