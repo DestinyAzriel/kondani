@@ -194,7 +194,7 @@ const locating = ref(false)
 const locationError = ref('')
 const errorMsg = ref('')
 
-const heroImg = 'https://images.unsplash.com/photo-1719179542047-a4d84fd35c1f?w=1100&q=80&fit=crop'
+const heroImg = 'https://images.unsplash.com/photo-1655683576616-c40706fa79f2?w=1100&q=80&fit=crop'
 const stepClass = (n) => (step.value === n ? 'on' : (step.value > n ? 'done' : ''))
 
 const initialPhotos = (authStore.user?.photos?.filter(Boolean) || []).map(url => ({ file: null, preview: url, url }))
